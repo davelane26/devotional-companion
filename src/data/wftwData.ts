@@ -3,6 +3,30 @@ import { WftwArticle } from "../types/devotional";
 
 export const WFTW_ARTICLES: WftwArticle[] = [
   {
+    "id": "wftw-2026-11-29",
+    "title": "Do not Lower God's Standards in the Last Days",
+    "date": "2026-11-29",
+    "displayDate": "Nov 29, 2026",
+    "author": "Zac Poonen",
+    "summary": "In Matthew 7:14, Jesus says that the way that He has described in the Sermon on the Mount is a very narrow way. Salvation is only through faith in Christ; it is...",
+    "scriptures": [
+      "Matthew 7:14",
+      "James 2:17",
+      "James 2:26",
+      "Luke 17:26-27"
+    ],
+    "paragraphs": [
+      "In Matthew 7:14, Jesus says that the way that He has described in the Sermon on the Mount is a very narrow way. Salvation is only through faith in Christ; it is not by works. It is not by keeping the Sermon on the Mount that we get life. We get life, first of all, by coming to Christ and acknowledging we are sinners, and that we can do nothing to get our sins forgiven. Next, we must believe that He paid the entire price for all our sins on the cross, and that because He died and He rose again from the dead, we receive forgiveness of sins as a free gift from God. However, salvation comes only when we have turned from our sin – this is called repentance.",
+      "If I have not turned from my sins in repentance, it is no use believing that Christ died for our sins because salvation is offered to those who repent and believe, not just to those who believe. There are many who believe - the world is full of Christians who believe that Christ died for their sins - but 95% of them have not repented. In that case, they have not received anything. They are asking God to forgive them, but they are still facing their sins; they need to turn around. But how do we know that our faith is genuine? James says in his letter that “Faith without works is dead.” (James 2:17). That is where the Sermon on the Mount comes in: if our faith is genuine, it will produce a desire to live the type of life described in the Sermon on the Mount.",
+      "Just like a human being has different desires from an animal, a Christian has heavenly desires. When God created Adam, He breathed into him the breath of life, but Adam also had flesh, so there were two pulls in him. One was the downward pull to earth because he had flesh, just like the animals. The other was the upward pull from God because of the divine life, divine breath in him. He responded to the downward pull in the garden of Eden, which is how he sinned.",
+      "And when a man keeps responding to the downward pull, he becomes like an animal. You find around the world that most men behave like animals towards each other, and animals do not have any interest in God. A lot of people do not have any interest in God, and they are just like animals. But when we respond to the voice of conscience that is reminding us of God, that helps us to turn towards Him, and that is the first step of salvation. When we respond to that and are really born again, it will produce a desire to live the type of life described in the Sermon on the Mount.",
+      "James describes it like this: just like the body without breath is dead, so faith without works is dead (James 2:26). He compares faith in the doctrines of Scripture to all the parts of our body. You may believe every single truth in Scripture – that is like saying this person has ten fingers, ten toes, two ears, two eyes one mouth. If all the internal parts of the body - liver, kidney, heart - are all there, but he is dead, what is the use of that? In that case, it does not matter if he is in even worse shape - has no hands and no eyes and no legs and no heart and no kidney - if he is dead, everything is useless. In the same way, what is the use of believing all the doctrines, if the breath is not there, and if the Holy Spirit has not brought in us the desire to live according to what is described in the Sermon on the Mount? “Faith without works is dead” (James 2:26). That kind of faith is exactly like a dead body. It may have all its parts, but not breath! Only when the body has breath, do you know it is living. And it is better to have a body with one hand (incomplete doctrine) that is living than have two hands (perfect doctrine) and be dead. We should not glory in our doctrines; we should not even glory in our gifts. That is the point: that the way to life is narrow. When a false prophet wants many people in his church, he is going to widen that gate. And that is exactly what many preachers have done, widen the gate so that many people would come in.",
+      "Noah in the Old Testament is a great example of a man who did not widen the gate. He was living in a time of tremendous sexual sin, immorality, violence, and evil, and Jesus said that the last days will be like the days of Noah, much like they are today (Luke 17:26-27). Noah, however, kept the gate narrow so that nobody could get in unless they were willing to fulfill the conditions. Ultimately, it was only his own family members that fulfilled those conditions and stayed in that church. Noah’s church was comprised of eight members - he, his wife, his three sons, and their wives - his whole family, but nobody else. It is not because he did not want anybody else - he preached to the whole world of his time to enter into the ark - but only these 8 wanted to enter in. Now if he had lowered the standard (Noah is called a preacher of righteousness), he could have gotten many more people. He could have gotten 80 or 800, but none of them would have qualified to get into the ark, and the entire world would have been destroyed. You and I would not be living today. We should thank God for Noah’s faithfulness.",
+      "If the last days are like the days of Noah, then there must be a few people like Noah in the last days, too, who do not lower God’s standards. There must be preachers of righteousness who keep the gate as narrow as Jesus made it - not legalists who try to make it narrower than what Jesus made it. I am sorry to say there are some people like that, too, who add to Scripture, who say things which Jesus never said and try to make the gate narrower than what Jesus made it. We have to make it the right size, and that is why we need to know Scripture."
+    ],
+    "sourceUrl": "https://www.cfcindia.com/wftw/do-not-lower-gods-standards-in-the-last-days"
+  },
+  {
     "id": "wftw-2026-11-22",
     "title": "How to Deal with Bad Fruit",
     "date": "2026-11-22",
@@ -109,36 +133,5 @@ export const WFTW_ARTICLES: WftwArticle[] = [
       "In worldly court-cases, the judges sometimes take many years to sift through all the evidence, before arriving at a judgment. And even then they could be wrong. If we have to adopt this method for disputes in the church, then we will have to spend all our life just listening to one side and the other before arriving at a conclusion. And we could still be wrong! But God has given us a better way: Just check as to who is at rest and who is in unrest. Check as to who refuses to justify himself and who is full of complaints. And you will have the answer straightaway, as to who is righteous and who is not. The thief on the cross has shown us the secret of discernment."
     ],
     "sourceUrl": "https://www.cfcindia.com/wftw/the-secret-of-discernment-12"
-  },
-  {
-    "id": "wftw-2026-10-25",
-    "title": "God's Intense Love for Us",
-    "date": "2026-10-25",
-    "displayDate": "Oct 25, 2026",
-    "author": "Zac Poonen",
-    "summary": "God has always required obedience from man. Under the old covenant, the Israelites were given commandments to obey. But they discovered that they could not keep...",
-    "scriptures": [
-      "Ezekiel 36:27",
-      "Deuteronomy 33:2",
-      "3",
-      "Hebrews 12:10"
-    ],
-    "paragraphs": [
-      "God has always required obedience from man. Under the old covenant, the Israelites were given commandments to obey. But they discovered that they could not keep God's laws perfectly.",
-      "Under the new covenant, God promises to write His laws in our hearts and minds so that we will not only obey Him but love to obey Him. God's promise is: I will put My Spirit within you and cause you to walk in My statutes, and you will be careful to observe My ordinances.\" (Ezekiel 36:27)",
-      "It is only through obeying His commandments that we can have fellowship with God.",
-      "Obedience however is something that many believers have not understood. Most believers have so misunderstood 'grace' that they consider obedience to be an Old Covenant requirement. God's commandments, as a result, are considered to be a heavy burden. This is a Satanic deception. It is the result of an ignorance of God's love. All of God's commandments are for our good and are meant to set us free. They all originate in the heart of a God Who loves us perfectly.",
-      "Moses says (concerning God giving His laws to Israel at Sinai), \"At God's right hand there was a fiery law for His people - indeed (this proves that) He loves His people\" (Deuteronomy 33:2, 3 - margin). The fact that God gives us His laws is a proof of His intense love for us.",
-      "Some of God's commandments may require self-denial on our part. But in the long run we will discover that they are for our very best. A father doesn't give commands to his children to burden them or harm them - but only to help them. This is how we need to see the commands that God gives us too. To have faith is to believe in a God Who is perfect in love. When we have such faith, we will delight to do God's commandments, at any cost.",
-      "Here lies the reason for so much of our defeat. The Devil has convinced people that God's commandments are either unnecessary, or a burden. If we don't understand why God calls us to do something, that only proves our own immaturity. One day, when we are a little more mature, we will understand.",
-      "When children are compelled to go to school, they may not understand why their parents won't allow them to stay at home and play. They may think their parents are being very hard towards them. But it is love that makes those parents compel their children to get an education.",
-      "Like those little children, we too don't often understand God's ways. But if we believed in His love, we would obey all His Word and submit to all His dealings, without any question.",
-      "Consider the matter of suffering. Why does a God of love allow us to go through suffering? That's because suffering is a part of the syllabus in our spiritual education. It is through suffering that God leads us on to maturity. If you have not had much opportunity to suffer, you certainly could not have learnt much in life that has any spiritual value.",
-      "Perhaps you grumbled and complained so much the last time you had a little suffering, that God now allows you to go your own way. That is sad, when God puts you on the shelf like that. I'd rather go through suffering every day of my life than be set aside by God on a shelf.",
-      "It is foolish to compare ourselves with others, when God leads us through suffering. That would be like your children wondering why they have to go to school when the poor children in the slums can play in the mud all day. All of God's dealings with us are in perfect love. He wants us to be happy - not with the superficial, frothy happiness of the world, but with that deep, everlasting happiness that comes through holiness of life. And there is just no way to be holy except through suffering.",
-      "He disciplines us for our good, that we may share His holiness.\" (Hebrews 12:10).",
-      "Jesus was the happiest man Who ever walked on this earth. Yet He was the One Who suffered the most. His happiness came out of doing the will of His Father - not by having an easy way through life. He knew His Father as perfect love and so He joyfully submitted to all that the Father sent His way. That was the secret of His life."
-    ],
-    "sourceUrl": "https://www.cfcindia.com/wftw/gods-intense-love-for-us"
   }
 ];
