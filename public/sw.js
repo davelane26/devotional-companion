@@ -1,4 +1,4 @@
-const CACHE_NAME = 'devotional-cache-202612042145';
+const CACHE_NAME = 'devotional-cache-202612050959';
 const STATIC_ASSETS = [
   './',
   './index.html',
