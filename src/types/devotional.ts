@@ -55,7 +55,7 @@ export interface BookStudyResponse {
 }
 
 // Reader & Navigation State
-export type ActiveTab = 'sermon' | 'book' | 'wftw' | 'journal';
+export type ActiveTab = 'sermon' | 'book' | 'wftw' | 'confessions' | 'journal';
 
 export type ReaderTheme = 'light' | 'sepia' | 'dark';
 

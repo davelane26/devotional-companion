@@ -7,6 +7,7 @@ import { NavigationTabs, MobileBottomBar } from './components/NavigationTabs';
 import { SermonView } from './components/SermonView';
 import { BookStudyView } from './components/BookStudyView';
 import { WordOfTheWeekView } from './components/WordOfTheWeekView';
+import { ConfessionsView } from './components/ConfessionsView';
 import { JournalView } from './components/JournalView';
 import { QrCodeModal } from './components/QrCodeModal';
 import { ActiveTab } from './types/devotional';
@@ -101,7 +102,7 @@ export const App: React.FC = () => {
         />
 
         {/* Loading State */}
-        {loading && !sermonPlan && !bookStudy && (
+        {activeTab !== 'confessions' && loading && !sermonPlan && !bookStudy && (
           <div className="py-20 text-center space-y-4">
             <div className="w-12 h-12 mx-auto rounded-full border-4 border-amber-200 border-t-amber-500 animate-spin" />
             <p className="text-sm font-medium text-slate-600 dark:text-slate-400">
@@ -111,7 +112,7 @@ export const App: React.FC = () => {
         )}
 
         {/* Error State */}
-        {error && !sermonPlan && !bookStudy && (
+        {activeTab !== 'confessions' && error && !sermonPlan && !bookStudy && (
           <div className="p-6 rounded-3xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900 text-center space-y-3">
             <AlertCircle className="w-8 h-8 text-rose-500 mx-auto" />
             <h3 className="text-base font-bold text-rose-900 dark:text-rose-200">
@@ -151,6 +152,10 @@ export const App: React.FC = () => {
         {/* Word of the Week View */}
         {activeTab === 'wftw' && (
           <WordOfTheWeekView settings={settings} articles={wftwArticles} />
+        )}
+
+        {activeTab === 'confessions' && (
+          <ConfessionsView settings={settings} />
         )}
 
         {/* Journal View */}

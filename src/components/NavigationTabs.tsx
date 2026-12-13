@@ -1,5 +1,5 @@
 import React from 'react';
-import { Radio, BookOpen, NotebookPen, Sparkles } from 'lucide-react';
+import { Radio, BookOpen, NotebookPen, ScrollText, Sparkles } from 'lucide-react';
 import { ActiveTab } from '../types/devotional';
 
 interface NavigationTabsProps {
@@ -30,6 +30,11 @@ export const NavigationTabs: React.FC<NavigationTabsProps> = ({
       icon: <Sparkles className="w-4 h-4 shrink-0" />,
     },
     {
+      id: 'confessions',
+      label: 'Confessions',
+      icon: <ScrollText className="w-4 h-4 shrink-0" />,
+    },
+    {
       id: 'journal',
       label: 'Journal',
       icon: <NotebookPen className="w-4 h-4 shrink-0" />,
@@ -47,6 +52,7 @@ export const NavigationTabs: React.FC<NavigationTabsProps> = ({
             <button
               key={tab.id}
               onClick={() => onTabChange(tab.id)}
+              aria-pressed={isActive}
               className={`flex-1 flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl font-medium text-xs sm:text-sm transition-all duration-200 active:scale-95 ${
                 isActive
                   ? 'bg-white dark:bg-slate-900 text-amber-600 dark:text-amber-400 shadow-md font-semibold ring-1 ring-black/5 dark:ring-white/10'
@@ -91,6 +97,11 @@ export const MobileBottomBar: React.FC<NavigationTabsProps> = ({
       icon: <Sparkles className="w-5 h-5" />,
     },
     {
+      id: 'confessions',
+      label: 'Confessions',
+      icon: <ScrollText className="w-5 h-5" />,
+    },
+    {
       id: 'journal',
       label: 'Journal',
       icon: <NotebookPen className="w-5 h-5" />,
@@ -107,7 +118,8 @@ export const MobileBottomBar: React.FC<NavigationTabsProps> = ({
             <button
               key={tab.id}
               onClick={() => onTabChange(tab.id)}
-              className="flex flex-col items-center justify-center flex-1 py-1 px-1 transition-all group relative active:scale-95"
+              aria-pressed={isActive}
+              className="flex min-w-0 flex-col items-center justify-center flex-1 py-1 px-1 transition-all group relative active:scale-95"
             >
               <div
                 className={`relative px-3 py-1 rounded-full transition-all duration-200 ${
